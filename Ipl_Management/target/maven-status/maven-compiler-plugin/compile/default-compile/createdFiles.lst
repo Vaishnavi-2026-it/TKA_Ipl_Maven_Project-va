@@ -1,0 +1,6 @@
+com\tka\dao\IPLDao.class
+com\tka\service\IPLService.class
+com\tka\client\IPLClient.class
+com\tka\controller\IPLController.class
+com\tka\utitlity\DBUtility.class
+com\tka\entity\Player.class
